@@ -4,7 +4,7 @@
 
 Un solo modelo rara vez está siempre disponible, es siempre barato y acierta siempre. Esta librería pasa una tarea por una lista ordenada de modelos y devuelve datos validados, cuánto costó y cómo llegó al resultado.
 
-Es un ejemplo pequeño e independiente de una idea que uso en un producto para un cliente universitario, donde el presupuesto no alcanzaba para usar un modelo grande en todo. No contiene código ni datos del cliente.
+Es un ejemplo pequeño e independiente de una idea que uso en un producto para un cliente universitario, donde el presupuesto no alcanzaba para usar un modelo grande en todo. La cascada de ese producto se probó con modelos reales. Esta versión se escribió aparte y no contiene código ni datos del cliente.
 
 ## Qué hace
 
@@ -81,7 +81,7 @@ uv run mypy
 
 ## Límites
 
-- Los proveedores se prueban con respuestas HTTP simuladas. No he publicado resultados con modelos reales.
+- Los proveedores se prueban con respuestas HTTP simuladas. Esta versión todavía no tiene resultados publicados con modelos reales.
 - El límite de costo es una estimación, no una garantía de facturación.
 - Las pausas viven en memoria, así que dos procesos separados no las comparten.
 - No incluye streaming, llamadas a herramientas ni imágenes.

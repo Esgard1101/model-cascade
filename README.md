@@ -8,7 +8,7 @@ One model is rarely always available, always cheap and always right. This librar
 prompt ─▶ small model ──rate limited──▶ next model ──invalid JSON──▶ one repair ──▶ validated result
 ```
 
-I built this as a small, independent example of an approach I use in a product for a university client, where the budget did not allow one large model for everything. It contains no client code or data.
+I built this as a small, independent example of an approach I use in a product for a university client, where the budget did not allow one large model for everything. The cascade in that product was tested with real models. This version was written separately and contains no client code or data.
 
 ## What it does
 
@@ -85,7 +85,7 @@ uv run mypy
 
 ## Limits
 
-- The providers are tested against simulated HTTP responses. I have not published results from live models.
+- The providers are tested against simulated HTTP responses. This version has no published results from live models yet.
 - The cost limit is an estimate, not a billing guarantee.
 - Cooldowns live in memory, so separate processes do not share them.
 - No streaming, tool calls or images.
