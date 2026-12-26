@@ -1,0 +1,34 @@
+{
+  "providers": {
+    "first": {
+      "type": "openai_compatible",
+      "base_url": "https://api.example.invalid/v1",
+      "api_key_env": "FIRST_PROVIDER_API_KEY"
+    },
+    "second": {
+      "type": "gemini",
+      "api_key_env": "SECOND_PROVIDER_API_KEY"
+    }
+  },
+  "routes": {
+    "orders": {
+      "steps": [
+        {
+          "provider": "first",
+          "model": "replace-with-a-small-model",
+          "input_price": 0,
+          "output_price": 0
+        },
+        {
+          "provider": "second",
+          "model": "replace-with-a-fallback-model",
+          "input_price": 0,
+          "output_price": 0
+        }
+      ],
+      "max_output_tokens": 512,
+      "timeout_s": 30,
+      "max_cost_usd": 0.01
+    }
+  }
+}
